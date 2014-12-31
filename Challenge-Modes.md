@@ -17,6 +17,7 @@ Challenge Mode ideas:
    * You cannot wear any headgear except for fedoras.
    * You can only ascend while wearing a leather jacket and a fedora and while wielding a bullwhip.
    * You must ascend while carrying a historic statue.
+ * Deal with the Devil: You start with a wand of wishing, and every item in the game is always cursed.
 
 Conducts:
 
