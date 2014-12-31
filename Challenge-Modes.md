@@ -7,6 +7,7 @@ Challenge Mode ideas:
  * You cannot wear anything.
  * You cannot eat meat (vegetarian).
  * You cannot eat animal products (vegan).
+ * You cannot eat (foodless).
  * The gods ignore you (atheist).
  * You cannot read (illiterate).
  * Dr. Jones:
