@@ -31,6 +31,13 @@ Conducts:
  * Book smart: Ascend knowing every spell.
  * Librarian: Ascend carrying at least one of every spellbook and scroll.
  * Jeweler: Ascend carrying at least one of every ring and amulet.
+ * The Pimp: Ascend carrying the following:
+   * blessed figurine of a succubus
+   * blessed figurine of an incubus
+   * blessed figurine of a nymph
+   * blessed figurine of a nurse
+   * can of grease
+   * greased unicorn horn
 
 Achievements:
 
