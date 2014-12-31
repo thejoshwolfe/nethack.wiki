@@ -31,4 +31,9 @@ Conducts:
  * Book smart: Ascend knowing every spell.
  * Librarian: Ascend carrying at least one of every spellbook and scroll.
  * Jeweler: Ascend carrying at least one of every ring and amulet.
- * Can't touch this: Ascend after surviving a wide-angle disintegration blast from your god.
+
+Achievements:
+
+ * Connoisseur: Eat every kind of [food](http://nethackwiki.com/wiki/Comestible) in a single run.
+ * Can't touch this: Survive a wide-angle disintegration blast from your god.
+ * Gorgophage: Eat Medusa's corpse and survive.
