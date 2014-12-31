@@ -12,11 +12,14 @@ Challenge Mode ideas:
  * You cannot read (illiterate).
  * You cannot wield any weapons (weaponless).
  * Dr. Jones:
-   * Start as a human male archaeologist.
+   * Start as a lawful human male archaeologist.
    * You cannot wear any armor except for leather jackets.
    * You cannot wear any headgear except for fedoras.
    * You can only ascend while wearing a leather jacket and a fedora and while wielding a bullwhip.
    * You must ascend while carrying a historic statue.
+ * Tourist:
+   * Cannot wear any armor except for a Hawaiian T-Shirt.
+   * Must snap a picture of Death, Famine, and Pestilence.
  * Deal with the Devil: You start with a wand of wishing, and every item in the game is always cursed.
 
 Conducts:
