@@ -21,4 +21,4 @@ Challenge Mode ideas:
 Conducts:
 
  * Demigod Party Kit: Ascend with an ice box containing at least 5 potions of booze and at least 3 hallucinogenic comestibles.
- * Man's Best Friend: Ascend while your starting pet is alive and adjacent to you, without the pet ever going feral.
+ * Man's Best Friend: Ascend while your starting pet is adjacent to you, alive and tame.
