@@ -10,9 +10,15 @@ Challenge Mode ideas:
  * You cannot eat (foodless).
  * The gods ignore you (atheist).
  * You cannot read (illiterate).
+ * You cannot wield any weapons (weaponless).
  * Dr. Jones:
    * Start as a human male archaeologist.
    * You cannot wear any armor except for leather jackets.
    * You cannot wear any headgear except for fedoras.
    * You can only ascend while wearing a leather jacket and a fedora and while wielding a bullwhip.
    * You must ascend while carrying a historic statue.
+
+Conducts:
+
+ * Demigod Party Kit: Ascend with an ice box containing at least 5 potions of booze and at least 3 hallucinogenic comestibles.
+ * Man's Best Friend: Ascend while your starting pet is alive and adjacent to you, without the pet ever going feral.
