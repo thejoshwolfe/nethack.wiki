@@ -22,15 +22,16 @@ Challenge Mode ideas:
    * Cannot wear any armor except for a Hawaiian T-Shirt.
    * You can only ascend while carrying any figurine and a cheap plastic imitation of the Amulet of Yendor.
    * Must have snapped pictures of Death, Famine, and Pestilence, and at least 7 other unique monsters with cameras that you ascend while carrying.
+ * Do No Harm:
+   * Start as a Healer.
+   * You cannot knowingly directly attack any monster.
+   * Attacking monsters in any indirect way results in some kind of penalty.
  * Deal with the Devil: You start with a wand of wishing, and every item in the game is generated cursed.
 
 Conducts:
 
  * Demigod Party Kit: Ascend with an ice box containing at least 5 potions of booze and at least 3 hallucinogenic comestibles.
  * Man's Best Friend: Ascend while your starting pet is adjacent to you, alive and tame.
- * Book smart: Ascend knowing every spell.
- * Librarian: Ascend carrying at least one of every spellbook and scroll.
- * Jeweler: Ascend carrying at least one of every ring and amulet.
  * The Pimp: Ascend carrying the following:
    * blessed figurine of a succubus
    * blessed figurine of an incubus
@@ -44,3 +45,7 @@ Achievements:
  * Connoisseur: Eat every kind of [food](http://nethackwiki.com/wiki/Comestible) in a single run.
  * Can't touch this: Survive a wide-angle disintegration blast from your god.
  * Gorgophage: Eat Medusa's corpse and survive.
+ * Bi-Player: Consort with both a succubus and an incubus in the same game.
+ * All Spells: Cast every spell successfully in a single game.
+ * Librarian: Hold at least one of every spellbook and scroll at once.
+ * Jeweler: Hold at least one of every ring and amulet at once.
