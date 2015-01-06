@@ -50,3 +50,4 @@ Achievements:
  * Librarian: Hold at least one of every spellbook and scroll at once.
  * Jeweler: Hold at least one of every ring and amulet at once.
  * Proud Mother: Name one of your offspring, and see that they grow up at least once.
+ * Demon Party: Summon a peaceful Juiblex and a peaceful Yeenoghu, and chat with each of them.
