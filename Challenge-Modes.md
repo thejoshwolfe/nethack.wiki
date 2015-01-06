@@ -25,7 +25,7 @@ Challenge Mode ideas:
  * Do No Harm:
    * Start as a Healer.
    * You cannot knowingly directly attack any monster.
-   * Attacking monsters in any indirect way results in some kind of penalty.
+   * Attacking monsters in any indirect way results in some kind of penalty, possibly divine anger.
  * Deal with the Devil: You start with a wand of wishing, and every item in the game is generated cursed.
 
 Conducts:
