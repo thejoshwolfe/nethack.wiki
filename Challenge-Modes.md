@@ -30,10 +30,11 @@ Challenge Mode ideas:
  * Purge the Body:
    * Start as a Monk.
    * You cannot eat anything.
-   * You cannot wear any armor, or anything metallic.
- * Brute Force:
+   * You cannot wear any body armor, any shield, or any metallic armor items.
+ * Rippling Biceps:
    * Start as a Barbarian.
    * You cannot wear anything.
+   * You are punished somehow for not killing often enough.
 
 Conducts:
 
