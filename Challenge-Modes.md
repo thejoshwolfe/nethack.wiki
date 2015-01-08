@@ -11,6 +11,7 @@ Challenge Mode ideas:
  * The gods ignore you (atheist).
  * You cannot read (illiterate).
  * You cannot wield any weapons (weaponless).
+ * Deal with the Devil: You start with a wand of wishing, and every item in the game is generated cursed.
  * Dr. Jones:
    * Start as a lawful human male archaeologist.
    * You cannot wear any armor except for leather jackets.
@@ -26,7 +27,13 @@ Challenge Mode ideas:
    * Start as a Healer.
    * You cannot knowingly directly attack any monster.
    * Attacking monsters in any indirect way results in some kind of penalty, possibly divine anger.
- * Deal with the Devil: You start with a wand of wishing, and every item in the game is generated cursed.
+ * Purge the Body:
+   * Start as a Monk.
+   * You cannot eat anything.
+   * You cannot wear any armor, or anything metallic.
+ * Brute Force:
+   * Start as a Barbarian.
+   * You cannot wear anything.
 
 Conducts:
 
