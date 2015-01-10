@@ -34,7 +34,7 @@ Challenge Mode ideas:
    * You cannot wear any body armor, any shield, or any metallic armor items.
  * Rippling Biceps:
    * Start as a Barbarian.
-   * You cannot wear anything.
+   * You cannot wear anything except for shoes.
    * You are punished somehow for not killing often enough.
 
 Conducts:
