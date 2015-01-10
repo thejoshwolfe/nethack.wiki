@@ -2,6 +2,7 @@ Challenge Mode ideas:
 
  * You only have one hand.
  * You are permanently blind.
+ * You are permanently deaf.
  * You are permanently hallucinating.
  * You cannot wear armor.
  * You cannot wear anything.
