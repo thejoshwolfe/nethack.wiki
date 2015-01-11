@@ -59,6 +59,6 @@ Achievements:
  * Librarian: Hold at least one of every spellbook and scroll at once.
  * Jeweler: Hold at least one of every ring and amulet at once.
  * Proud Mother: Name one of your offspring, and see that they grow up at least once.
- * Demon Party: Summon a peaceful Juiblex and a peaceful Yeenoghu, and chat with each of them.
+ * Demon Tea Party: Summon a peaceful Juiblex and a peaceful Yeenoghu, and chat with each of them.
  * Supreme Being: Have all possible intrinsics in your natural form.
  * I've Dune It: Make a crysknife.
