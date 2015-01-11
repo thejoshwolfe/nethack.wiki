@@ -62,3 +62,4 @@ Achievements:
  * Demon Tea Party: Summon a peaceful Juiblex and a peaceful Yeenoghu, and chat with each of them.
  * Supreme Being: Have all possible intrinsics in your natural form.
  * I've Dune It: Make a crysknife.
+ * Walk the Dogs: Have a two pets leashed at once.
