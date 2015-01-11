@@ -1,1 +1,1 @@
-See [[Challenge Modes]].
+Click on the links in the "Pages" box.
