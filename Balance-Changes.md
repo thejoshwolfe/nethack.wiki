@@ -1,6 +1,7 @@
 Although I tried to keep the balance the same, I did change the balance in the following ways. Throughout this discussion "metagame" means anything a proxy could help you with, such as [interhack](http://nethackwiki.com/wiki/Interhack).
 
  * Monks now start with cursed fortune cookies. This might be useful for herding pets or something.
+ * Eating one of a stack of fortune cookies (while not blind) might reveal the rest of the stack's BUC status. Uncursed and blessed are hard to tell apart, but cursed will be obvious.
  * When a steed is galloping, it gets a speed boost on every movement, not just the "running" type movements ('9h', 'H', 'gh', '_', etc.). This makes galloping steeds faster around corners and maneuvering around monsters, etc. This change was made so that '5h' and 'hhhhh' are equivalent, i.e. the '5' part is implemented in the client.
  * Blind players can decide whether they want to feel the ground after they observe what happens when they move.
    * In the original game: Non-blind characters can look at the ground with ':' for free; you can do it repeatedly, and it never takes any time. If you're blind, using ':' takes a turn to feel the ground. However, if you move to a new space, you automatically check the ground as though you'd pressed ':', and it doesn't cost a turn. Then if you use ':' again, it would cost a turn. It's possible to move without checking the ground with 'mh'. After doing this, if you want to feel the ground, you'd press ':', and it would cost a turn.
