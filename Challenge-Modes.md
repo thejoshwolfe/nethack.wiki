@@ -63,3 +63,19 @@ Achievements:
  * Supreme Being: Have all possible intrinsics in your natural form.
  * I've Dune It: Make a crysknife.
  * Walk the Dogs: Have a two pets leashed at once.
+
+Unlockable Roles:
+
+ * Archaeologist: Hit with a wielded bullwhip, apply a bullwhip, wear a leather jacket, or wear a fedora.
+ * Barbarian: Starts unlocked.
+ * Caveman: Hit with a wielded club, or fire a `*` class item with a wielded sling.
+ * Healer: Hit with a wielded scalpel, or apply a stethoscope.
+ * Knight: Hit with a wielded lance, or apply a lance, or move while mounted on a steed.
+ * Monk: Eat a fortune cookie.
+ * Priest: Buy divine protection.
+ * Ranger: Fire an arrow with a wielded bow, or fire a crossbow bolt with a wielded crossbow.
+ * Rogue: Unlock something with a lockpick.
+ * Samurai: Hit with a wielded katana.
+ * Tourist: Wear a Hawaiian shirt, or apply an expensive camera.
+ * Valkyrie: Starts unlocked.
+ * Wizard: Starts unlocked.
