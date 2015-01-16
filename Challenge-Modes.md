@@ -70,8 +70,8 @@ Unlockable Roles:
  * Barbarian: Starts unlocked.
  * Caveman: Hit with a wielded club, or fire a `*` class item with a wielded sling.
  * Healer: Hit with a wielded scalpel, or apply a stethoscope.
- * Knight: Hit with a wielded lance, or apply a lance, or move while mounted on a steed.
- * Monk: Eat a fortune cookie.
+ * Knight: Hit with a wielded lance, apply a lance, or move while mounted on a steed.
+ * Monk: Enhance your bare hands skill at least once.
  * Priest: Buy divine protection.
  * Ranger: Fire an arrow with a wielded bow, or fire a crossbow bolt with a wielded crossbow.
  * Rogue: Unlock something with a lockpick.
