@@ -63,6 +63,7 @@ Achievements:
  * Supreme Being: Have all possible intrinsics in your natural form.
  * I've Dune It: Make a crysknife.
  * Walk the Dogs: Have a two pets leashed at once.
+ * CLEAR_FOUNTAIN_LOOTED: Loot the same fountain twice.
 
 Unlockable Roles:
 
