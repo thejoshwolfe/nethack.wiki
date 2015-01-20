@@ -8,6 +8,7 @@ Although I tried to keep the balance the same, I did change the balance in the f
  * For every space you can see that is lit by any means, you always know whether it's lit temporarily (lantern, etc.), permanently (scroll of light, etc.), or both.
    * You can now probably tell when a yellow light is about to come around a dark, distant corner that you've already explored.
    * Walking into a room that your pet carried a lit lantern into will tell you whether the room will still be lit when the lantern goes out.
+ * You can now always see what weapons/armor/accessories monsters have equipped. Previously, you'd need to notice messages like "The gnome wields a bow.", but now you can just see that the gnome is wielding a bow. You'll still only notice cursed wields if you see the wielding happen: "The bow welds itself to the gnome's hand!". You won't be able to see non-equipped items, like potions and gold.
  * Monks now start with cursed fortune cookies. This might be useful for herding pets or something.
  * Eating one of a stack of fortune cookies (while not blind) might reveal the rest of the stack's BUC status. Uncursed and blessed are hard to tell apart, but cursed will be obvious.
  * When a steed is galloping, it gets a speed boost on every movement, not just the "running" type movements ('9h', 'H', 'gh', '_', etc.). This makes galloping steeds faster around corners and maneuvering around monsters, etc. This change was made so that '5h' and 'hhhhh' are equivalent, i.e. the '5' part is implemented in the client.
