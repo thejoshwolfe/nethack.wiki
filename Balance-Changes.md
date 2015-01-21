@@ -14,16 +14,16 @@ Although I tried to keep the balance the same, I did change the balance in the f
    * Also, all ambiguously described items are given randomized unique descriptions:
      * gray stone: light gray stone, dark gray stone, pale gray stone, square gray stone.
      * conical hat: blue conical hat, green conical hat.
-     * runed broadsword: TBD.
-     * bag: TBD.
-     * candle: TBD.
-     * lamp: TBD.
-     * whistle: TBD.
-     * flute: TBD.
-     * horn: TBD.
-     * harp: TBD.
-     * drum: TBD.
-     * <color> gem: TBD.
+     * runed broadsword: TBD x2.
+     * bag: TBD x4.
+     * candle: TBD x2.
+     * lamp: TBD x2.
+     * whistle: TBD x2.
+     * flute: TBD x2.
+     * horn: TBD x4.
+     * harp: TBD x2.
+     * drum: TBD x2.
+     * <color> gem: TBD x5 (green has 5).
  * Monks now start with cursed fortune cookies. This might be useful for herding pets or something.
  * Eating one of a stack of fortune cookies (while not blind) might reveal the rest of the stack's BUC status. Uncursed and blessed are hard to tell apart, but cursed will be obvious.
  * When a steed is galloping, it gets a speed boost on every movement, not just the "running" type movements ('9h', 'H', 'gh', '_', etc.). This makes galloping steeds faster around corners and maneuvering around monsters, etc. This change was made so that '5h' and 'hhhhh' are equivalent, i.e. the '5' part is implemented in the client.
