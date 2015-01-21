@@ -23,7 +23,7 @@ Although I tried to keep the balance the same, I did change the balance in the f
      * horn: curly horn, straight horn, smooth horn, awkward horn.
      * harp: oak harp, ebony harp.
      * drum: tall drum, short drum.
-     * <color> gem: sparkling <color> gem, glistening <color> gem, glittering <color> gem, swirly <color> gem, opaque <color> gem. (the color green would use all 5 descriptions.)
+     * green gem, etc.: sparkling green gem, glistening green gem, glittering green gem, swirly green gem, opaque green gem.
  * Monks now start with cursed fortune cookies. This might be useful for herding pets or something.
  * Eating one of a stack of fortune cookies (while not blind) might reveal the rest of the stack's BUC status. Uncursed and blessed are hard to tell apart, but cursed will be obvious.
  * When a steed is galloping, it gets a speed boost on every movement, not just the "running" type movements ('9h', 'H', 'gh', '_', etc.). This makes galloping steeds faster around corners and maneuvering around monsters, etc. This change was made so that '5h' and 'hhhhh' are equivalent, i.e. the '5' part is implemented in the client.
