@@ -1,4 +1,4 @@
-Challenge Mode ideas:
+Challenge Modes:
 
  * You only have one hand.
  * You are permanently blind.
@@ -58,7 +58,7 @@ Achievements:
  * The Way of the Ninja Star: Enhance shuriken skill to expert.
  * Practice Makes Boredom: Enhance all 28 of the Tourist's different weapon skills to at least basic.
 
-Unlockable Roles:
+How to Unlock Roles:
 
  * Archaeologist: Hit with a wielded bullwhip, apply a bullwhip, wear a leather jacket, or wear a fedora.
  * Barbarian: Starts unlocked.
