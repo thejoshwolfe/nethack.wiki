@@ -65,6 +65,7 @@ Achievements:
  * Walk the Dogs: Have a two pets leashed at once.
  * CLEAR_FOUNTAIN_LOOTED: Loot the same fountain twice.
  * Spelunker Today: chat with a non-hostile archaeologist player monster.
+ * The Way of the Ninja Star: Enhance shuriken skill to expert.
 
 Unlockable Roles:
 
