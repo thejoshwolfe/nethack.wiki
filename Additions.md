@@ -39,25 +39,29 @@ Challenge Modes:
 
 Achievements:
 
- * Demigod Party Kit: Ascend with an ice box containing at least 5 potions of booze and at least 3 hallucinogenic comestibles.
- * Man's Best Friend: Ascend while your starting pet is adjacent to you, alive and tame.
- * Connoisseur: Eat every kind of [food](http://nethackwiki.com/wiki/Comestible) in a single run.
- * Can't touch this: Survive a wide-angle disintegration blast from your god.
- * Gorgophage: Eat Medusa's corpse without dying.
- * Bi-Player: Consort with both a succubus and an incubus in the same game.
- * All Spells: Cast every spell successfully in a single game.
- * Librarian: Hold at least one of every spellbook and scroll at once.
- * Jeweler: Hold at least one of every ring and amulet at once.
- * One-Man Band: Play every type of musical instrument in one game (horn, flute, harp, bugle, bell, drum).
- * Proud Mother: Name one of your offspring, and see that they grow up at least once.
- * Demon Lord Tea Party: Summon a peaceful Juiblex and a peaceful Yeenoghu, and chat with each of them.
- * Supreme Being: Have all possible intrinsics in your natural form.
- * I've Dune It: Make a crysknife.
- * Walk the Dogs: Have two pets leashed at once.
- * CLEAR_FOUNTAIN_LOOTED: Loot the same fountain twice.
- * Spelunker Today: chat with a non-hostile archaeologist player monster.
- * The Way of the Ninja Star: Enhance shuriken skill to expert.
- * Practice Makes Boredom: Enhance all 28 of the Tourist's different weapon skills to at least basic.
+ * Notable Ascensions:
+   * Demigod Party Kit: Ascend with an ice box containing at least 5 potions of booze and at least 3 hallucinogenic comestibles.
+   * Man's Best Friend: Ascend while your starting pet is adjacent to you, alive and tame.
+ * So You're a Pudding Farmer:
+   * Connoisseur: Eat every kind of [food](http://nethackwiki.com/wiki/Comestible) in a single run.
+   * All Spells: Cast every spell successfully in a single game.
+   * Librarian: Hold at least one of every spellbook and scroll at once.
+   * Jeweler: Hold at least one of every ring and amulet at once.
+   * One-Man Band: Play every type of musical instrument in one game (horn, flute, harp, bugle, bell, drum).
+ * Too Hard. Not Fun:
+   * Supreme Being: Have all possible intrinsics in your natural form.
+   * CLEAR_FOUNTAIN_LOOTED: Loot the same fountain twice.
+   * The Way of the Ninja Star: Enhance shuriken skill to expert.
+   * Practice Makes Boredom: Enhance all 28 of the Tourist's different weapon skills to at least basic.
+ * Other:
+   * Can't touch this: Survive a wide-angle disintegration blast from your god.
+   * Gorgophage: Eat Medusa's corpse without dying.
+   * Bi-Player: Consort with both a succubus and an incubus in the same game.
+   * Proud Mother: Name one of your offspring, and see that they grow up at least once.
+   * Demon Lord Tea Party: Summon a peaceful Juiblex and a peaceful Yeenoghu, and chat with each of them.
+   * I've Dune It: Make a crysknife.
+   * Walk the Dogs: Have two pets leashed at once.
+   * Spelunker Today: chat with a non-hostile archaeologist player monster.
 
 How to Unlock Roles:
 
