@@ -48,6 +48,7 @@ Achievements:
  * All Spells: Cast every spell successfully in a single game.
  * Librarian: Hold at least one of every spellbook and scroll at once.
  * Jeweler: Hold at least one of every ring and amulet at once.
+ * One-Man Band: Play every type of musical instrument in one game (horn, flute, harp, bugle, bell, drum).
  * Proud Mother: Name one of your offspring, and see that they grow up at least once.
  * Demon Lord Tea Party: Summon a peaceful Juiblex and a peaceful Yeenoghu, and chat with each of them.
  * Supreme Being: Have all possible intrinsics in your natural form.
