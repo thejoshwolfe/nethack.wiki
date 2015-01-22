@@ -37,32 +37,22 @@ Challenge Mode ideas:
    * You cannot wear anything except for shoes.
    * You are punished somehow for not killing often enough.
 
-Conducts:
+Achievements:
 
  * Demigod Party Kit: Ascend with an ice box containing at least 5 potions of booze and at least 3 hallucinogenic comestibles.
  * Man's Best Friend: Ascend while your starting pet is adjacent to you, alive and tame.
- * The Pimp: Ascend carrying the following:
-   * blessed figurine of a succubus
-   * blessed figurine of an incubus
-   * blessed figurine of a nymph
-   * blessed figurine of a nurse
-   * can of grease
-   * greased unicorn horn
-
-Achievements:
-
  * Connoisseur: Eat every kind of [food](http://nethackwiki.com/wiki/Comestible) in a single run.
  * Can't touch this: Survive a wide-angle disintegration blast from your god.
- * Gorgophage: Eat Medusa's corpse and survive.
+ * Gorgophage: Eat Medusa's corpse without dying.
  * Bi-Player: Consort with both a succubus and an incubus in the same game.
  * All Spells: Cast every spell successfully in a single game.
  * Librarian: Hold at least one of every spellbook and scroll at once.
  * Jeweler: Hold at least one of every ring and amulet at once.
  * Proud Mother: Name one of your offspring, and see that they grow up at least once.
- * Demon Tea Party: Summon a peaceful Juiblex and a peaceful Yeenoghu, and chat with each of them.
+ * Demon Lord Tea Party: Summon a peaceful Juiblex and a peaceful Yeenoghu, and chat with each of them.
  * Supreme Being: Have all possible intrinsics in your natural form.
  * I've Dune It: Make a crysknife.
- * Walk the Dogs: Have a two pets leashed at once.
+ * Walk the Dogs: Have two pets leashed at once.
  * CLEAR_FOUNTAIN_LOOTED: Loot the same fountain twice.
  * Spelunker Today: chat with a non-hostile archaeologist player monster.
  * The Way of the Ninja Star: Enhance shuriken skill to expert.
