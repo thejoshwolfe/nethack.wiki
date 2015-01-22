@@ -66,6 +66,7 @@ Achievements:
  * CLEAR_FOUNTAIN_LOOTED: Loot the same fountain twice.
  * Spelunker Today: chat with a non-hostile archaeologist player monster.
  * The Way of the Ninja Star: Enhance shuriken skill to expert.
+ * Practice Makes Boredom: Enhance all 28 of the Tourist's different weapon skills to at least basic.
 
 Unlockable Roles:
 
