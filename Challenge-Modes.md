@@ -64,6 +64,7 @@ Achievements:
  * I've Dune It: Make a crysknife.
  * Walk the Dogs: Have a two pets leashed at once.
  * CLEAR_FOUNTAIN_LOOTED: Loot the same fountain twice.
+ * Spelunker Today: chat with a non-hostile archaeologist player monster.
 
 Unlockable Roles:
 
